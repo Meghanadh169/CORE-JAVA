@@ -6,6 +6,7 @@ public class DemoTrymultipleCatch {
     int j=0;
     int[] nums=new int[5];
     try{
+        
        int z=i/j;
       
        System.out.println(nums[5]);
@@ -18,7 +19,6 @@ public class DemoTrymultipleCatch {
    }
    catch(NullPointerException e){
     System.out.println(e);
-
    }
    catch(Exception e){
     System.out.println("somethingwent wrong");
