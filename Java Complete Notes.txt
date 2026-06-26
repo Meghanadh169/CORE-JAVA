@@ -1,0 +1,156 @@
+Java Complete Notes
+Index :-
+Introduction
+1. Java Fundamentals
+1.1 Java Virtual Machine (JVM)
+1.2 Java Runtime Environment (JRE)
+1.3 Java Development Kit (JDK)
+1.4 Platform Independence in Java
+1.5 Just-In-Time (JIT) Compiler
+2. Java Program Structure
+2.1 Main Method Syntax (public static void main(String[] args))
+2.2 Role of Keywords: public, static, void, main, String args[]
+2.3 What if main is not static?
+3. Java Memory and String Handling
+3.1 Java String Pool
+3.2 System.out vs System.err
+4. Input in Java
+4.1 Ways to Take Input
+- Command Line
+- BufferedReader
+- Console Class
+- Scanner Class
+5. Java Syntax and Operators
+5.1 print, println, and printf
+5.2 >> vs >>>
+5.3 Dot Operator.
+6. Data Types in Java
+6.1 Primitive Data Types
+6.2 Non-Primitive Data Types
+6.3 Wrapper Classes
+- Need and Features
+- Autoboxing and Unboxing
+7. Variables in Java
+7.1 Instance vs Local Variables
+7.2 Instance vs Class Variables
+7.3 static Keyword
+7.4 this Keyword
+8. String Handling Classes
+8.1 String vs StringBuffer
+8.2 StringBuffer vs StringBuilder
+9. Object-Oriented Programming Concepts
+9.1 OOP Overview
+9.2 Encapsulation
+9.3 Inheritance
+9.4 Polymorphism
+9.5 Abstraction
+10. Classes and Objects
+10.1 What is a Class?
+10.2 What is an Object?
+10.3 Real-Life Example
+11. Constructors in Java
+11.1 What is a Constructor?
+11.2 Types of Constructors
+- Default
+-Parameterized
+- Constructor Overloading
+11.3 Copy Constructor
+11.4 Constructor vs Method
+11.5 What if No Constructor is Provided?
+12. Packages in Java
+12.1 Definition and Purpose
+13. Pointers in Java
+13.1 Why Java Does Not Support Pointers
+14. Interfaces in Java
+14.1 What is an Interface?
+14.2 Interface Features
+14.3 Interface Example (Remote Control analogy)
+14.4 Default Methods in Interface
+14.5 Interface vs Abstract Class
+15. Abstraction
+15.1 What is Abstraction?
+15.2 Abstract Class in Java
+15.3 Abstract Methods and Concrete Methods
+15.4 Abstract Class Real-Life Example (Vehicle)
+Created by Te jas Waghmare | Linkcode Technology | 2025
+16. Encapsulation
+16.1 What is Encapsulation?
+16.2 Data Hiding and Controlled Access
+16.3 Real-Life Example (Capsule analogy)
+17. Aggregation
+17.1 What is Aggregation?
+17.2 Has-a Relationship
+17.3 Unidirectional Association
+18. Inheritance
+18.1 What is Inheritance?
+18.2 Types of Inheritance
+- Single
+- Multilevel
+- Hierarchical
+- Multiple (via Interfaces only)
+18.3 Why Multiple Inheritance is Not Supported
+18.4 Diamond Problem
+19. Polymorphism
+19.1 What is Polymorphism?
+19.2 Compile-Time Polymorphism (Method Overloading)
+19.3 Runtime Polymorphism (Method Overriding)
+19.4 Real-Life Example (Printer)
+19.5 Static Methods and Overriding
+20. Collection Framework in Java
+20.1 What is the Collection Framework?
+20.2 Interfaces in Collections (Set, List, Queue, Deque)
+20.3 Classes in Collections (ArrayList, Vector, LinkedList, TreeSet, etc.)
+21. Vector in Java
+21.1 Features of Vector
+21.2 Vector vs ArrayList
+21.3 Synchronization in Vector
+22. Exception Handling in Java
+22.1 What is Exception Handling?
+22.2 try, catch, finally, throw
+22.3 Types of Exceptions
+-Built-in
+- User-defined
+22.4 Runtime Exceptions
+22.5 Checked vs Unchecked Exceptions
+22.6 Difference between Error and Exception
+22.7 NullPointerException
+Created by Te jas Waghmare | Linkcode Technology | 2025
+23. final Keyword in Java
+23.1 Final
+Variable 23.2 Final Method 23.3 Final
+Class 23.4 Purpose and Usage
+24. finally Block in Java
+24.1 What is the finally Block?
+24.2 Usage in try-catch-finally
+24.3 Importance of Resource Cleanup
+24.4 Example of finally Block Execution
+25. finalize() Method in Java
+25.1 What is finalize()?
+25.2 Role in Garbage Collection
+25.3 Usage and Limitations
+25.4 Example of finalize()
+26. super Keyword in Java
+26.1 What is the super Keyword?
+26.2 Accessing Parent Constructor
+26.3 Accessing Parent Methods
+26.4 Accessing Parent Variables
+26.5 Real-life Use of super
+27. Multitasking in Java
+27.1 What is Multitasking?
+27.2 Role of Threads
+27.3 Benefits of Multitasking
+28. Multithreading in Java
+28.1 What is a Thread?
+28.2 Multithreaded Program
+28.3 Advantages of Multithreading
+28.4 Threads vs Processes
+29. Thread Creation in Java
+29.1 Extending Thread Class
+29.2 Implementing Runnable Interface
+29.3 Runnable Interface Benefits.
+29.4 run() vs start()
+30. Thread Life Cycle
+30.1 New
+30.2 Runnable
+30.3 Blocked
+Created by Te jas Waghmare | Linkcode Technology | 2025
